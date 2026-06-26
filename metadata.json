@@ -1,0 +1,6 @@
+{
+  "name": "Video Watermark Remover",
+  "description": "An interactive tool to detect, select, and remove watermarks from legally owned videos using canvas-based analysis and inpainting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
